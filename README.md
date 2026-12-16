@@ -2,12 +2,12 @@
 
 Introduction au Machine Learning · ISE2 2026 · Régression linéaire, Ridge et Lasso
 
-- **Étudiant(e) :** À compléter
-- **Numéro TP :** 9159 (4 derniers chiffres de 34929159)
+- **Étudiant:** RIRADJIM NGARMOUNDOU TRESOR
+- **Numéro TP :** 9159
 
 ## Objectif
 
-Estimer le loyer mensuel d'un logement à Dakar à partir de ses caractéristiques (surface, quartier, distance au centre, état, etc.). On compare trois modèles : la régression linéaire, Ridge et Lasso. Les données sont synthétiques : 5 000 annonces pour le fichier complet, dont 4 000 forment mon échantillon personnel.
+Il s'agit dans ce TP d'estimer le loyer mensuel d'un logement à Dakar à partir de ses caractéristiques (surface, quartier, distance au centre, état, etc.). On compare trois modèles à savoir la régression linéaire, Ridge et Lasso. Les données sont synthétiques et il y'a 5 000 annonces pour le fichier complet dont 4 000 forment mon échantillon personnel.
 
 ## Contenu du dossier
 
