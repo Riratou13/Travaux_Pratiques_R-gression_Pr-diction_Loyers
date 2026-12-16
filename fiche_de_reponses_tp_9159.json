@@ -1,0 +1,21 @@
+{
+ "Q1": "Fichier 5000 x 24 ; échantillon 4000 x 24 ; premier id DK-11186 ; somme nb_pieces = 12851",
+ "Q2": "surface_m2 (146), nb_sdb (133), meuble (84), nb_clim (183), dist_mer_km (66), caution_fcfa (318)",
+ "Q3": "DK-59740 annee_construction=9999 ; DK-91865 surface_m2=3490 (VIL) ; DK-93153 loyer_kfcfa=1225000 ; (4e : DK-96520 dist_centre_km=0)",
+ "Q4": "22 libellés avant, 17 quartiers après",
+ "Q5": "Unité : milliers de FCFA ; médiane 300 000 -> 295 000 ; moyenne 1 650 000 -> 533 000 ; plus cher : DK-91865, Almadies, VIL",
+ "Q6": "caution_fcfa ; rapport = 2 ou 3 ; gardée : non",
+ "Q7": "325 000 / 315 000 / 228 000 ; meilleur état : code 1",
+ "Q8": "31 lignes ; quartier : Keur Massar",
+ "Q9": "Libellés de quartier écrits de plusieurs façons : 72; Loyers saisis en FCFA au lieu de milliers de FCFA : 11; Surfaces 10 fois trop grandes : 21; Distance au centre = 0 km : 31; Année de construction = 9999 : 241",
+ "Q11": "3200 / 800 ; 1re ligne test : DK-60038 ; loyer moyen test : 501 000 FCFA",
+ "Q12": "R² = 0.772 ; RMSE = 304 000 FCFA ; MAE = 195 000 FCFA",
+ "Q13": "nb_pieces = 171 000, nb_chambres = -64 000, dist_centre_km = 67 000, temps_trajet_centre_min = 3 000 ; corr pièces/chambres = 0.969 ; corr dist/trajet = 0.974",
+ "Q14": "R² = 0.921",
+ "Q15": "alpha = 1 ; R² = 0.772 ; RMSE = 304 000 FCFA",
+ "Q16": "nb_pieces = 78 000, nb_chambres = 13 000, dist_centre_km = -2 000, temps_trajet_centre_min = -9 000",
+ "Q17": "alpha = 0.1 ; R² = 0.772 ; RMSE = 304 000 FCFA",
+ "Q18": "10 coefficients nuls : nb_chambres, etage, ascenseur, dist_centre_km, temps_trajet_centre_min, nb_photos, quartier_Ngor, agence_Dakar Prestige, agence_Keur Gui Agence, agence_Teranga Immo",
+ "Q20": "Linéaire 764 000 ; Ridge 764 000 ; Lasso 764 000 (FCFA)",
+ "Bonus": "R² après exp = 0.952 (contre 0.772) ; R² sur log = 0.978"
+}
